@@ -1,0 +1,5 @@
+venv/
+models/
+llama.cpp/
+*.gguf
+.DS_Store
